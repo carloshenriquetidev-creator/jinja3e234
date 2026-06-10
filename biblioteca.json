@@ -1,0 +1,112 @@
+[
+  {
+    "id": "L001",
+    "titulo": "A História da Fórmula 1",
+    "autor": "Christopher Hilton",
+    "genero": "Esporte/Motorsport",
+    "ano_lancamento": 2002,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira  F9"
+  },
+  {
+    "id": "L002",
+    "titulo": "Senna: O Brasileiro que Conquistou o Mundo",
+    "autor": "Ernesto Rodrigues",
+    "genero": "Biografia",
+    "ano_lancamento": 2004,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "indisponivel",
+    "localizacao": "Prateleira A87"
+  },
+  {
+    "id": "L003",
+    "titulo": "Formula 1: The Official History",
+    "autor": "Maurice Hamilton",
+    "genero": "História do Esporte",
+    "ano_lancamento": 2021,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira Livros F1"
+  },
+  {
+    "id": "L004",
+    "titulo": "Michael Schumacher: A Vida de um Campeão",
+    "autor": "James Allen",
+    "genero": "Biografia",
+    "ano_lancamento": 2007,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira Livros F1"
+  },
+  {
+    "id": "L005",
+    "titulo": "F1 Mavericks: Os Rebeldes da Fórmula 1",
+    "autor": "Alan Henry",
+    "genero": "Esporte/Motorsport",
+    "ano_lancamento": 2016,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "indisponivel",
+    "localizacao": "Prateleira Livros F1"
+  },
+  {
+    "id": "L006",
+    "titulo": "Lewis Hamilton: O Campeão",
+    "autor": "Frank Worrall",
+    "genero": "Biografia",
+    "ano_lancamento": 2019,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira Livros F1"
+  },
+  {
+    "id": "L007",
+    "titulo": "Formula 1 Technology",
+    "autor": "Peter Wright",
+    "genero": "Engenharia Automotiva",
+    "ano_lancamento": 2001,
+    "plataforma": "Livro físico",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira Livros F1"
+  },
+  {
+    "id": "L008",
+    "titulo": "Niki Lauda: A Vida em Alta Velocidade",
+    "autor": "Maurice Hamilton",
+    "genero": "Biografia",
+    "ano_lancamento": 2019,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira Livros F1"
+  },
+  {
+    "id": "L009",
+    "titulo": "Formula 1: Drive to Survive – Inside Story",
+    "autor": "Ben Hunt",
+    "genero": "Esporte/Documentário",
+    "ano_lancamento": 2023,
+    "plataforma": "Livro físico, eBook",
+    "classificacao": "Livre",
+    "status": "indisponivel",
+    "localizacao": "Prateleira Livros F1"
+  },
+  {
+    "id": "L010",
+    "titulo": "Grand Prix: A História das Corridas",
+    "autor": "Alan Henry",
+    "genero": "História do Esporte",
+    "ano_lancamento": 1999,
+    "plataforma": "Livro físico",
+    "classificacao": "Livre",
+    "status": "disponivel",
+    "localizacao": "Prateleira Livros F1"
+  }
+]
